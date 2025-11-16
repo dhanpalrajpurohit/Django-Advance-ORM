@@ -1,0 +1,125 @@
+# ----------------------------------------
+# Python
+# ----------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually contains a build manifest and logs
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Django static & media
+/static/
+media/
+staticfiles/
+static/
+
+# Django migration backups
+*/migrations/*__pycache__/
+*/migrations/*.pyc
+*/migrations/*.py
+
+
+# ----------------------------------------
+# Environment
+# ----------------------------------------
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# ----------------------------------------
+# VS Code
+# ----------------------------------------
+.vscode/
+.code-workspace
+
+# ----------------------------------------
+# OS Files
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# Byte-compiled
+# ----------------------------------------
+*.pyo
+*.pyd
+
+# ----------------------------------------
+# MyPy
+# ----------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ----------------------------------------
+# dotenv
+# ----------------------------------------
+.env
+.env.*
+.envrc
+
+# ----------------------------------------
+# Other common ignores
+# ----------------------------------------
+*.sqlite3
+logs/
+tmp/
+cache/
